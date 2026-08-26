@@ -1,0 +1,1125 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>NyumbaFind | Find Your Home in Nairobi</title>
+
+    <!-- Flask static CSS -->
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <!-- =========================
+         NAVIGATION
+    ========================== -->
+
+    <header class="navbar">
+
+        <div class="logo">
+            <h1>NyumbaFind</h1>
+        </div>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#houses">Houses</a>
+            <a href="#apartments">Apartments</a>
+            <a href="#areas">Areas</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
+    </header>
+
+
+    <!-- =========================
+         HERO SECTION
+    ========================== -->
+
+    <section id="home" class="hero">
+
+        <div class="hero-content">
+
+            <h2>Find Your Perfect Home in Nairobi</h2>
+
+            <p>
+                Discover houses and apartments in
+                Nairobi's best residential areas.
+            </p>
+
+            <a href="#properties" class="hero-button">
+                Find a Home
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         SEARCH SECTION
+    ========================== -->
+
+    <section class="search-section">
+
+        <div class="search-container">
+
+            <h2>Find Your Next Home</h2>
+
+            <form id="property-search">
+
+                <div class="search-box">
+
+                    <label for="location">
+                        Location
+                    </label>
+
+                    <select id="location" name="location">
+
+                        <option value="">
+                            Select Area
+                        </option>
+
+                        <option>South B</option>
+                        <option>South C</option>
+                        <option>Parklands</option>
+                        <option>Lavington</option>
+                        <option>Westlands</option>
+                        <option>Kileleshwa</option>
+                        <option>Muthaiga</option>
+                        <option>Langata</option>
+
+                    </select>
+
+                </div>
+
+
+                <div class="search-box">
+
+                    <label for="property">
+                        Property Type
+                    </label>
+
+                    <select id="property" name="property">
+
+                        <option value="">
+                            Select Type
+                        </option>
+
+                        <option>House</option>
+                        <option>Apartment</option>
+                        <option>Bedsitter</option>
+                        <option>1 Bedroom</option>
+                        <option>2 Bedrooms</option>
+                        <option>3 Bedrooms</option>
+                        <option>4 Bedrooms</option>
+
+                    </select>
+
+                </div>
+
+
+                <div class="search-box">
+
+                    <label for="bedrooms">
+                        Bedrooms
+                    </label>
+
+                    <select id="bedrooms" name="bedrooms">
+
+                        <option value="">
+                            Any Bedrooms
+                        </option>
+
+                        <option>1 Bedroom</option>
+                        <option>2 Bedrooms</option>
+                        <option>3 Bedrooms</option>
+                        <option>4 Bedrooms</option>
+                        <option>5+ Bedrooms</option>
+
+                    </select>
+
+                </div>
+
+
+                <div class="search-box">
+
+                    <label for="price">
+                        Maximum Rent
+                    </label>
+
+                    <select id="price" name="max_rent">
+
+                        <option value="">
+                            Any Price
+                        </option>
+
+                        <option>KSh 15,000</option>
+                        <option>KSh 25,000</option>
+                        <option>KSh 35,000</option>
+                        <option>KSh 50,000</option>
+                        <option>KSh 75,000</option>
+                        <option>KSh 100,000</option>
+                        <option>KSh 150,000+</option>
+
+                    </select>
+
+                </div>
+
+
+                <button type="submit" class="search-button">
+                    Search
+                </button>
+
+            </form>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         PROPERTY TYPES
+    ========================== -->
+
+    <section id="properties" class="section">
+
+        <div class="section-heading">
+
+            <h2>What Are You Looking For?</h2>
+
+            <p>
+                Choose between houses and apartments.
+            </p>
+
+        </div>
+
+
+        <div class="category-container">
+
+
+            <!-- MAIN HOUSES -->
+
+            <div class="category-card">
+
+                <img
+                    src="{{ url_for('static', filename='assets/muthaiga.jpg') }}"
+                    alt="Main house in Nairobi"
+                >
+
+                <div class="category-content">
+
+                    <h3>Main Houses</h3>
+
+                    <p>
+                        Spacious standalone houses suitable
+                        for families, with privacy, parking
+                        and larger living spaces.
+                    </p>
+
+                    <a href="#houses" class="button">
+                        View Houses
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <!-- APARTMENTS -->
+
+            <div class="category-card">
+
+                <img
+                    src="{{ url_for('static', filename='assets/apartment22.jpg') }}"
+                    alt="Modern apartment in Nairobi"
+                >
+
+                <div class="category-content">
+
+                    <h3>Apartments</h3>
+
+                    <p>
+                        Find bedsitters and one, two, three
+                        and four-bedroom apartments in Nairobi.
+                    </p>
+
+                    <a href="#apartments" class="button">
+                        View Apartments
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         MAIN HOUSES
+    ========================== -->
+
+    <section id="houses" class="section">
+
+        <div class="section-heading">
+
+            <h2>Main Houses</h2>
+
+            <p>
+                Find spacious family houses across Nairobi.
+            </p>
+
+        </div>
+
+
+        <div class="property-grid">
+
+
+            <!-- HOUSE 1 -->
+
+            <div class="property-card">
+
+                <div class="image-container">
+
+                    <img
+                        src="{{ url_for('static', filename='assets/muthaiga.jpg') }}"
+                        alt="Four bedroom house in Muthaiga"
+                    >
+
+                    <span class="property-label">
+                        House
+                    </span>
+
+                </div>
+
+                <div class="property-info">
+
+                    <h3>4 Bedroom Family House</h3>
+
+                    <p class="location">
+                        📍 Muthaiga, Nairobi
+                    </p>
+
+                    <p>
+                        Spacious family house with
+                        parking, kitchen and large living room.
+                    </p>
+
+                    <div class="property-details">
+
+                        <span>🛏 4 Beds</span>
+                        <span>🚿 3 Baths</span>
+                        <span>🚗 Parking</span>
+
+                    </div>
+
+                    <div class="property-bottom">
+
+                        <strong>KSh 150,000 / month</strong>
+
+                        <button class="view-button">
+                            View Details
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- HOUSE 2 -->
+
+            <div class="property-card">
+
+                <div class="image-container">
+
+                    <img
+                        src="{{ url_for('static', filename='assets/mainsouthc.jpg') }}"
+                        alt="Four bedroom house in Langata"
+                    >
+
+                    <span class="property-label">
+                        House
+                    </span>
+
+                </div>
+
+                <div class="property-info">
+
+                    <h3>4 Bedroom Family House</h3>
+
+                    <p class="location">
+                        📍 Langata, Nairobi
+                    </p>
+
+                    <p>
+                        Comfortable family home with
+                        spacious rooms and parking.
+                    </p>
+
+                    <div class="property-details">
+
+                        <span>🛏 4 Beds</span>
+                        <span>🚿 3 Baths</span>
+                        <span>🚗 Parking</span>
+
+                    </div>
+
+                    <div class="property-bottom">
+
+                        <strong>KSh 90,000 / month</strong>
+
+                        <button class="view-button">
+                            View Details
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- HOUSE 3 -->
+
+            <div class="property-card">
+
+                <div class="image-container">
+
+                    <img
+                        src="{{ url_for('static', filename='assets/mainlavington.jpg') }}"
+                        alt="Three bedroom house in Lavington"
+                    >
+
+                    <span class="property-label">
+                        House
+                    </span>
+
+                </div>
+
+                <div class="property-info">
+
+                    <h3>3 Bedroom Family House</h3>
+
+                    <p class="location">
+                        📍 Lavington, Nairobi
+                    </p>
+
+                    <p>
+                        Modern family home in a quiet
+                        residential neighbourhood.
+                    </p>
+
+                    <div class="property-details">
+
+                        <span>🛏 3 Beds</span>
+                        <span>🚿 2 Baths</span>
+                        <span>🚗 Parking</span>
+
+                    </div>
+
+                    <div class="property-bottom">
+
+                        <strong>KSh 120,000 / month</strong>
+
+                        <button class="view-button">
+                            View Details
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- HOUSE 4 -->
+
+            <div class="property-card">
+
+                <div class="image-container">
+
+                    <img
+                        src="{{ url_for('static', filename='assets/mainsouthc.jpg') }}"
+                        alt="Three bedroom house in South C"
+                    >
+
+                    <span class="property-label">
+                        House
+                    </span>
+
+                </div>
+
+                <div class="property-info">
+
+                    <h3>3 Bedroom House</h3>
+
+                    <p class="location">
+                        📍 South C, Nairobi
+                    </p>
+
+                    <p>
+                        Family house close to shops
+                        and other amenities.
+                    </p>
+
+                    <div class="property-details">
+
+                        <span>🛏 3 Beds</span>
+                        <span>🚿 2 Baths</span>
+                        <span>🚗 Parking</span>
+
+                    </div>
+
+                    <div class="property-bottom">
+
+                        <strong>KSh 85,000 / month</strong>
+
+                        <button class="view-button">
+                            View Details
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         APARTMENTS
+    ========================== -->
+
+    <section id="apartments" class="section">
+
+        <div class="section-heading">
+
+            <h2>Apartments</h2>
+
+            <p>
+                Modern apartments in selected Nairobi areas.
+            </p>
+
+        </div>
+
+
+        <div class="property-grid">
+
+
+            <!-- APARTMENT 1 -->
+
+            <div class="property-card">
+
+                <div class="image-container">
+
+                    <img
+                        src="{{ url_for('static', filename='assets/bedsitter-southb.jpg') }}"
+                        alt="Two bedroom apartment in South B"
+                    >
+
+                    <span class="property-label">
+                        Apartment
+                    </span>
+
+                </div>
+
+                <div class="property-info">
+
+                    <h3>2 Bedroom Apartment</h3>
+
+                    <p class="location">
+                        📍 South B, Nairobi
+                    </p>
+
+                    <p>
+                        Located around Sanasana Shopping
+                        Centre, Aresa and Diamond areas.
+                    </p>
+
+                    <div class="property-details">
+
+                        <span>🛏 2 Beds</span>
+                        <span>🚿 2 Baths</span>
+                        <span>🚗 Parking</span>
+
+                    </div>
+
+                    <div class="property-bottom">
+
+                        <strong>KSh 35,000 / month</strong>
+
+                        <button class="view-button">
+                            View Details
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- APARTMENT 2 -->
+
+            <div class="property-card">
+
+                <div class="image-container">
+
+                    <img
+                        src="{{ url_for('static', filename='assets/south-b.jpg') }}"
+                        alt="Two bedroom apartment in South C"
+                    >
+
+                    <span class="property-label">
+                        Apartment
+                    </span>
+
+                </div>
+
+                <div class="property-info">
+
+                    <h3>2 Bedroom Apartment</h3>
+
+                    <p class="location">
+                        📍 South C, Nairobi
+                    </p>
+
+                    <p>
+                        Apartments around Mogoya,
+                        Dafam and Five Star areas.
+                    </p>
+
+                    <div class="property-details">
+
+                        <span>🛏 2 Beds</span>
+                        <span>🚿 2 Baths</span>
+                        <span>🚗 Parking</span>
+
+                    </div>
+
+                    <div class="property-bottom">
+
+                        <strong>KSh 40,000 / month</strong>
+
+                        <button class="view-button">
+                            View Details
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- APARTMENT 3 -->
+
+            <div class="property-card">
+
+                <div class="image-container">
+
+                    <img
+                        src="{{ url_for('static', filename='assets/parkland.jpg') }}"
+                        alt="Two bedroom apartment in Westlands"
+                    >
+
+                    <span class="property-label">
+                        Apartment
+                    </span>
+
+                </div>
+
+                <div class="property-info">
+
+                    <h3>2 Bedroom Apartment</h3>
+
+                    <p class="location">
+                        📍 Westlands, Nairobi
+                    </p>
+
+                    <p>
+                        Modern apartment close to
+                        shopping centres and offices.
+                    </p>
+
+                    <div class="property-details">
+
+                        <span>🛏 2 Beds</span>
+                        <span>🚿 2 Baths</span>
+                        <span>🚗 Parking</span>
+
+                    </div>
+
+                    <div class="property-bottom">
+
+                        <strong>KSh 65,000 / month</strong>
+
+                        <button class="view-button">
+                            View Details
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- APARTMENT 4 -->
+
+            <div class="property-card">
+
+                <div class="image-container">
+
+                    <img
+                        src="{{ url_for('static', filename='assets/keleshwa.jpg') }}"
+                        alt="Three bedroom apartment in Kileleshwa"
+                    >
+
+                    <span class="property-label">
+                        Apartment
+                    </span>
+
+                </div>
+
+                <div class="property-info">
+
+                    <h3>3 Bedroom Apartment</h3>
+
+                    <p class="location">
+                        📍 Kileleshwa, Nairobi
+                    </p>
+
+                    <p>
+                        Spacious modern apartment
+                        suitable for a family.
+                    </p>
+
+                    <div class="property-details">
+
+                        <span>🛏 3 Beds</span>
+                        <span>🚿 2 Baths</span>
+                        <span>🚗 Parking</span>
+
+                    </div>
+
+                    <div class="property-bottom">
+
+                        <strong>KSh 75,000 / month</strong>
+
+                        <button class="view-button">
+                            View Details
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- APARTMENT 5 -->
+
+            <div class="property-card">
+
+                <div class="image-container">
+
+                    <img
+                        src="{{ url_for('static', filename='assets/parkland.jpg') }}"
+                        alt="One bedroom apartment in Parklands"
+                    >
+
+                    <span class="property-label">
+                        Apartment
+                    </span>
+
+                </div>
+
+                <div class="property-info">
+
+                    <h3>1 Bedroom Apartment</h3>
+
+                    <p class="location">
+                        📍 Parklands, Nairobi
+                    </p>
+
+                    <p>
+                        Modern apartment suitable
+                        for an individual or couple.
+                    </p>
+
+                    <div class="property-details">
+
+                        <span>🛏 1 Bed</span>
+                        <span>🚿 1 Bath</span>
+                        <span>🚗 Parking</span>
+
+                    </div>
+
+                    <div class="property-bottom">
+
+                        <strong>KSh 45,000 / month</strong>
+
+                        <button class="view-button">
+                            View Details
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- APARTMENT 6 -->
+
+            <div class="property-card">
+
+                <div class="image-container">
+
+                    <img
+                        src="{{ url_for('static', filename='assets/lavington.jpg') }}"
+                        alt="Three bedroom apartment in Lavington"
+                    >
+
+                    <span class="property-label">
+                        Apartment
+                    </span>
+
+                </div>
+
+                <div class="property-info">
+
+                    <h3>3 Bedroom Apartment</h3>
+
+                    <p class="location">
+                        📍 Lavington, Nairobi
+                    </p>
+
+                    <p>
+                        Spacious apartment with
+                        modern finishes.
+                    </p>
+
+                    <div class="property-details">
+
+                        <span>🛏 3 Beds</span>
+                        <span>🚿 2 Baths</span>
+                        <span>🚗 Parking</span>
+
+                    </div>
+
+                    <div class="property-bottom">
+
+                        <strong>KSh 80,000 / month</strong>
+
+                        <button class="view-button">
+                            View Details
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         AREAS
+    ========================== -->
+
+    <section id="areas" class="section">
+
+        <div class="section-heading">
+
+            <h2>Explore Nairobi Areas</h2>
+
+            <p>
+                Find a home in the area that suits you.
+            </p>
+
+        </div>
+
+
+        <div class="area-grid">
+
+
+            <div class="area-card">
+
+                <img
+                    src="{{ url_for('static', filename='assets/south-b.jpg') }}"
+                    alt="South B Nairobi"
+                >
+
+                <h3>South B</h3>
+
+                <p>
+                    Sanasana Shopping Centre,
+                    Aresa and Diamond.
+                </p>
+
+            </div>
+
+
+            <div class="area-card">
+
+                <img
+                    src="{{ url_for('static', filename='assets/mainsouthc.jpg') }}"
+                    alt="South C Nairobi"
+                >
+
+                <h3>South C</h3>
+
+                <p>
+                    Mogoya, Dafam and Five Star.
+                </p>
+
+            </div>
+
+
+            <div class="area-card">
+
+                <img
+                    src="{{ url_for('static', filename='assets/parkland.jpg') }}"
+                    alt="Parklands Nairobi"
+                >
+
+                <h3>Parklands</h3>
+
+                <p>
+                    Houses and apartments in Parklands.
+                </p>
+
+            </div>
+
+
+            <div class="area-card">
+
+                <img
+                    src="{{ url_for('static', filename='assets/lavington.jpg') }}"
+                    alt="Lavington Nairobi"
+                >
+
+                <h3>Lavington</h3>
+
+                <p>
+                    Houses and apartments in Lavington.
+                </p>
+
+            </div>
+
+
+            <div class="area-card">
+
+                <img
+                    src="{{ url_for('static', filename='assets/apartment22.jpg') }}"
+                    alt="Westlands Nairobi"
+                >
+
+                <h3>Westlands</h3>
+
+                <p>
+                    Houses and apartments in Westlands.
+                </p>
+
+            </div>
+
+
+            <div class="area-card">
+
+                <img
+                    src="{{ url_for('static', filename='assets/keleshwa.jpg') }}"
+                    alt="Kileleshwa Nairobi"
+                >
+
+                <h3>Kileleshwa</h3>
+
+                <p>
+                    Modern homes and apartments.
+                </p>
+
+            </div>
+
+
+            <div class="area-card">
+
+                <img
+                    src="{{ url_for('static', filename='assets/muthaiga.jpg') }}"
+                    alt="Muthaiga Nairobi"
+                >
+
+                <h3>Muthaiga</h3>
+
+                <p>
+                    Spacious homes in Muthaiga.
+                </p>
+
+            </div>
+
+
+            <div class="area-card">
+
+                <img
+                    src="{{ url_for('static', filename='assets/images.jpg') }}"
+                    alt="Langata Nairobi"
+                >
+
+                <h3>Langata</h3>
+
+                <p>
+                    Houses and apartments in Langata.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         ABOUT
+    ========================== -->
+
+    <section id="about" class="about-section">
+
+        <div>
+
+            <h2>About NyumbaFind</h2>
+
+            <p>
+                NyumbaFind is a Nairobi house-hunting
+                platform designed to make finding a
+                home easier.
+            </p>
+
+            <p>
+                Search for houses and apartments based
+                on location, property type, bedrooms
+                and rent.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         CONTACT
+    ========================== -->
+
+    <section id="contact" class="contact-section">
+
+        <div class="section-heading">
+
+            <h2>Contact Us</h2>
+
+            <p>
+                Interested in a property?
+                Get in touch with us.
+            </p>
+
+        </div>
+
+
+        <form class="contact-form" id="contact-form">
+
+            <label for="name">
+                Full Name
+            </label>
+
+            <input
+                type="text"
+                id="name"
+                name="name"
+                placeholder="Enter your name"
+            >
+
+
+            <label for="email">
+                Email
+            </label>
+
+            <input
+                type="email"
+                id="email"
+                name="email"
+                placeholder="Enter your email"
+            >
+
+
+            <label for="message">
+                Message
+            </label>
+
+            <textarea
+                id="message"
+                name="message"
+                rows="6"
+                placeholder="Ask us about a property"
+            ></textarea>
+
+
+            <button type="submit">
+                Send Message
+            </button>
+
+            <p
+                id="contact-status"
+                class="form-status"
+                aria-live="polite">
+            </p>
+
+        </form>
+
+    </section>
+
+
+    <!-- =========================
+         FOOTER
+    ========================== -->
+
+    <footer>
+
+        <h2>NyumbaFind</h2>
+
+        <p>
+            Find houses and apartments across Nairobi.
+        </p>
+
+        <p>
+            South B | South C | Parklands |
+            Lavington | Westlands | Kileleshwa |
+            Muthaiga | Langata
+        </p>
+
+        <p>
+            &copy; 2026 NyumbaFind. All Rights Reserved.
+        </p>
+
+    </footer>
+
+
+    <!-- Flask static JavaScript -->
+    <script src="{{ url_for('static', filename='app.js') }}"></script>
+
+</body>
+
+</html>
+```
